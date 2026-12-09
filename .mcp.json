@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "callab": {
+      "type": "http",
+      "url": "https://plugin-us.callab.ai/mcp"
+    }
+  }
+}
