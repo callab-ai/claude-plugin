@@ -1,7 +1,7 @@
 {
   "name": "callab",
   "displayName": "Callab AI",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Build, test, run and analyse Callab AI voice and text agents: create and test agents, review calls, outcomes and transcripts, run campaigns, manage integrations and webhooks, and chart your numbers.",
   "author": {
     "name": "Callab",
@@ -18,5 +18,7 @@
   "icon": "./logo.png",
   "privacyPolicyUrl": "https://callab.ai/legal/privacy",
   "termsOfServiceUrl": "https://callab.ai/legal/terms",
-  "supportUrl": "https://callab.ai/company/contact"
+  "supportUrl": "https://callab.ai/company/contact",
+  "repository": "https://github.com/callab-ai/claude-plugin",
+  "documentationUrl": "https://github.com/callab-ai/claude-plugin#readme"
 }

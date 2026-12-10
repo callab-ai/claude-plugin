@@ -33,6 +33,14 @@ The connector is the Callab MCP server at `https://plugin-us.callab.ai/mcp` (OAu
 
 Claude reads before it writes. It states every change and asks you to confirm before creating, updating, publishing, cloning or deleting anything, and before sending a test message to an agent.
 
+## Data and third parties
+
+The plugin itself stores nothing. Its tools read and write data in your Callab workspace through Callab's own API: agents, calls, transcripts, outcomes, campaigns and contacts (which include names and phone numbers).
+
+Callab processes that data with the subprocessors listed in Annex III of the Callab Data Processing Agreement (https://callab.ai/legal/dpa), including telephony (Twilio), speech-to-text (Deepgram), text-to-speech (ElevenLabs), AI models (OpenAI, Groq), content delivery (Cloudflare), monitoring (Datadog) and product analytics (PostHog), plus Callab's cloud hosting providers.
+
+Callab keeps call, transcript and contact data for the life of your account, under the Callab privacy policy. When a customer is flagged as handling personal health data, Callab retains none of it, so neither the agent nor this plugin sees it.
+
 ## Links
 
 - Website: https://callab.ai
