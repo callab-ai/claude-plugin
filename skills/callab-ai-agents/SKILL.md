@@ -12,8 +12,8 @@ use `callab-launch-readiness`.
 
 1. `list_agents` with `search` (a name) and `status` when asked; `per_page` up to 100.
    The result carries a `total`. There is no modality filter: read `modality` on each row.
-2. `get_agent` for one agent: its configuration, `head_version_id` and whether the draft
-   has unpublished changes. `describe_agent` when the user wants every field.
+2. `get_agent` for one agent: its configuration and whether the draft has unpublished
+   changes. `describe_agent` when the user wants every field.
 3. Answer what was asked (name, status, language, voice, last change), not the record.
 
 ## Change settings

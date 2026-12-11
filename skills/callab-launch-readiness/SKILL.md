@@ -18,6 +18,6 @@ description: Check whether a Callab agent is ready to go live, fix what blocks i
    warnings, or blocked and why.
 6. **Publish** only when it is ready and the user confirms. Say that publishing makes the
    current draft the live version that campaigns and deployments run unless they pin
-   another one. Then `publish_agent` with `id` and `expected_version_id` set to the
-   `head_version_id` from the `get_agent` you just read. A `409 stale_version` means the
-   agent changed since: read it again, show what changed, and ask before retrying.
+   another one. Then `publish_agent` with `id`; pass `expected_version_id` only when the `get_agent`
+   you just read shows a `head_version_id`, otherwise omit it. A `409 stale_version` means
+   the agent changed since: read it again, show what changed, and ask before retrying.

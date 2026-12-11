@@ -1,7 +1,7 @@
 {
   "name": "callab",
   "displayName": "Callab AI",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Build, test, run and analyse Callab AI voice and text agents: create and test agents, review calls, outcomes and transcripts, run campaigns, manage integrations and webhooks, and chart your numbers.",
   "author": {
     "name": "Callab",
